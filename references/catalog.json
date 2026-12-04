@@ -1,0 +1,29 @@
+[
+  {
+    "title": "A micro Lie theory for state estimation in robotics",
+    "topic": "02-state-estimation",
+    "file": "sola_micro_lie_theory.pdf",
+    "url": "https://arxiv.org/pdf/1812.01537",
+    "source": "https://arxiv.org/abs/1812.01537",
+    "rights": "Public reading copy; redistribution not verified; local only",
+    "status": "Not downloaded in this environment"
+  },
+  {
+    "title": "On-Manifold Preintegration for Real-Time Visual-Inertial Odometry",
+    "topic": "02-state-estimation",
+    "file": "forster_preintegration.pdf",
+    "url": "https://arxiv.org/pdf/1512.02363",
+    "source": "https://arxiv.org/abs/1512.02363",
+    "rights": "Public reading copy; redistribution not verified; local only",
+    "status": "Not downloaded in this environment"
+  },
+  {
+    "title": "Planning Algorithms — Steven LaValle",
+    "topic": "04-geometric-planning",
+    "file": "lavalle_planning_algorithms.pdf",
+    "url": "https://lavalle.pl/planning/book.pdf",
+    "source": "https://lavalle.pl/planning/",
+    "rights": "Public reading copy; redistribution not verified; local only",
+    "status": "Not downloaded in this environment"
+  }
+]
