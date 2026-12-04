@@ -1,5 +1,7 @@
 # Reading catalog
 
+- [Commercial robotics capability library](commercial-robotics-library.md)
+
 The JSON manifest contains public reading-copy URLs. Topic README files contain additional books, research and source-code links. Initial links are curated from prior discussion; not all have been independently rechecked.
 
 | Title | Source | Rights |
