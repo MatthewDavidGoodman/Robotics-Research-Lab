@@ -17,4 +17,6 @@ Projects are proposals, not completed experiments. Start with one, keep dependen
 | P11 | [Sensor physics and perception](../topics/11-sensor-physics-perception/README.md) | Measure camera calibration repeatability using a printed checkerboard. | Proposed |
 | P12 | [Multiphysics and simulation validation](../topics/12-multiphysics-validation/README.md) | Verify a one-dimensional heat diffusion solver against an analytical solution. | Proposed |
 
+| P13 | Sensor data quality | [Offline sensor-log QA](p13-sensor-log-qa/README.md) | Synthetic baseline tested (4/4 tests) |
+
 Use [the template](template/README.md) for each approved project.
