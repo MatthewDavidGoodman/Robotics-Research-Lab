@@ -1,6 +1,7 @@
 # Reading catalog
 
 - [Commercial robotics capability library](commercial-robotics-library.md)
+- [Awesome Robotics — curated courses, libraries, simulators and research venues](awesome-robotics-curated.md)
 
 The JSON manifest contains public reading-copy URLs. Topic README files contain additional books, research and source-code links. Initial links are curated from prior discussion; not all have been independently rechecked.
 
