@@ -24,6 +24,7 @@ Read an authoritative source; reproduce a small baseline using existing software
 
 - [Project backlog](projects/README.md)
 - [Reading catalog](references/README.md)
+- [Awesome Robotics curated learning and software map](references/awesome-robotics-curated.md)
 - [Research log](RESEARCH_LOG.md)
 - [Setup](SETUP.md)
 
